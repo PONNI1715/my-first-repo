@@ -1,0 +1,54 @@
+.header {
+  width: 1000px;
+  height: 38.37px;
+  background-color: #4b2e83;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  color: white;
+}
+
+.header-left {
+  width: 120px;
+}
+
+.logo {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.header-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.search-input {
+  width: 280px;
+  height: 24px;
+  border-radius: 6px;
+  border: none;
+  padding: 0 8px;
+  font-size: 12px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-right button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 24px;
+  height: 24px;
+  background-color: #c4c4c4;
+  border-radius: 50%;
+}
+  

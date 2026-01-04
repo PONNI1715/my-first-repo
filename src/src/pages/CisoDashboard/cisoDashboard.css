@@ -1,0 +1,5 @@
+.dashboard-container {
+  padding: 16px 24px;
+  background-color: #f7f8fa;
+  min-height: calc(100vh - 64px);
+}

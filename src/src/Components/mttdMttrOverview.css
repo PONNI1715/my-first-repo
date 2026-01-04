@@ -1,0 +1,122 @@
+/* OUTER CARD */
+.mttd-card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  margin-top: 16px;
+}
+
+/* HEADER */
+.mttd-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.mttd-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.info {
+  font-size: 13px;
+  color: #888;
+}
+
+.filter-btn {
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 6px;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+/* BODY */
+.mttd-body {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* METRIC CARD */
+.metric-card {
+  padding: 16px;
+  border-right: 1px solid #eee;
+}
+
+.metric-card:last-child {
+  border-right: none;
+}
+
+.metric-card h4 {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* CONTENT */
+.metric-content {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* CIRCLE */
+.circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 6px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.circle.green {
+  border-color: #0b6e3f;
+  color: #0b6e3f;
+}
+
+.circle.orange {
+  border-color: #f57c00;
+  color: #f57c00;
+}
+
+/* INFO */
+.metric-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.metric-value {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.metric-value strong {
+  font-weight: 700;
+}
+
+.percent {
+  margin-left: 8px;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 12px;
+  background: #eef3ff;
+  color: #1e88e5;
+}
+
+.percent.down {
+  background: #eef3ff;
+  color: #1e88e5;
+}
+
+.metric-desc {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
